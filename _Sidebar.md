@@ -1,3 +1,3 @@
-[Kasli-backplane-adapter](Home)  
+[Kasli Backplane Adapter](Home)  
 
 [Main Sinara Wiki](https://github.com/sinara-hw/meta/wiki)

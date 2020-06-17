@@ -10,7 +10,7 @@ Power supplies are filtered, it's an alternative to front panel power jack. Cloc
 
 ## Depreciation
 
-No backplane was ever produced to match the connector on Kasli v1.1 and the idea was discontinued in favor of a [Compact PCI Serial](https://github.com/sinara-hw/meta/wiki/Compact-PCI-Serial-EEM-ecosystem) solution.  The backplane connector has been depreciated on Kasli from V2 onwards and this adaptor is no longer required to access EEM 8-11.
+No backplane was ever produced to match the connector on Kasli v1.1 and the idea was discontinued in favor of a [Compact PCI Serial](https://github.com/sinara-hw/meta/wiki/Compact-PCI-Serial-EEM-ecosystem) solution.  The backplane connector has been depreciated on Kasli from V2 onwards and this adaptor is no longer required to access EEM 8-11 on those boards.
  
 Whilst it is compatible with the VHDCI carrier, it only functions as a way of powering the card and so is likely of little practical use (you can just mount a barrel connector instead of the backplane connector on VHDCI carrier if you want a way of powering it from the rear).
 

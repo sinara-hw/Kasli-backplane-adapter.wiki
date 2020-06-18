@@ -1,6 +1,6 @@
 # Kasli Backplane Adaptor
 
-Backplane adapter for [Kasli](https://github.com/sinara-hw/Kasli/wiki) v1.1 and [VHDCI](https://github.com/sinara-hw/VHDCI_Carrier/wiki) carriers.  Required to access the 4x connectors (EEM 8-11) routed to the backplane on [Kasli](https://github.com/sinara-hw/Kasli/wiki) v1.1.
+Backplane adapter for [Kasli](https://github.com/sinara-hw/Kasli/wiki) v1.1 and [VHDCI](https://github.com/sinara-hw/VHDCI_Carrier/wiki) carriers.  Required to access the 4x connectors (EEM 8-11) routed to the backplane on Kasli v1.1.
 
 Design files (schematics, PCB layouts, BOMs) can be found at [Kasli-backplane-adapter/releases](https://github.com/sinara-hw/Kasli-backplane-adapter/releases).
 
